@@ -19,11 +19,11 @@ Incremental game ditargetkan untuk pemain casual, terutama kepada pemain yang in
 Target utama dari game ini adalah untuk mengumpulkan gold sebanyak-banyaknya tanpa batas. Pemain dapat mengupgrade *resource* mereka agar mendapatkan gold yang lebih banyak setiap detik.
 ### *2.2 Project Scope*
 Pada game ini akan diimplementasikan fitur-fitur berikut:
-* Tap untuk collect resource.
-* Menampilkan angka output dari resource yang didapat setelah Tap.
-* Auto Collect gold berdasarkan resource yang sudah diupgrade.
+* Tap untuk collect gold berdasarkan resource yang dimiliki.
+* Menampilkan angka output dari gold yang didapat setelah Tap.
+* Auto Collect gold berdasarkan resource yang sudah dimiliki.
 * Membuka resource dan mengupgrade resource.
-* Achievement setiap Resource diupgrade.
+* Achievement setiap Resource diunlock.
 * Save melalui local & cloud.
 * Menembakkan analytics untuk ditinjau oleh developer.
 
