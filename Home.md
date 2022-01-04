@@ -95,10 +95,7 @@ Mengkombinasikan kedua cara saving.Menggunakan 2 Button, yaitu *load from local*
 
 ## 5. Technical Design
 ### *5.1 Class Diagram*
-
-[image info](https://drive.google.com/file/d/1xCsHnPReY-ai9Q5yQxMV9-DTQDohvUop/view?usp=sharing)
-
-[[/images/Incremental Game Class Diagram.png|Class Diagram]]
+[Class Diagram](https://drive.google.com/file/d/1jDuHayZWx3gQSfeL3XjN3fJ5Omf_fHiX/view?usp=sharing)
 
 ### *5.2 Activity Diagram*
 
