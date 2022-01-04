@@ -6,14 +6,14 @@
 |02-01-2021|0.0|Rheditia Ferdiansyah|Initial Document|
 
 ## Table of Content
-1. [Content Version History](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki/_new#1-content-version-history)
-2. [Introduction](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki/_new#2-introduction)
-3. [Technical Overview](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki/Home/_edit#3-technical-overview)
-4. [Technical Feature](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki/Home/_edit#4-technical-feature)
-5. [Technical Design](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki/Home/_edit#5-technical-design)
-6. [Administrative Data](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki/Home/_edit#6-administrative-data)
-7. [Reusable Codes](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki/Home/_edit#7-reusable-codes)
-8. [Other Notes](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki/Home/_edit#8-other-notes)
+1. [Content Version History](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki#1-content-version-history)
+2. [Introduction](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki#2-introduction)
+3. [Technical Overview](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki#3-technical-overview)
+4. [Technical Feature](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki#4-technical-feature)
+5. [Technical Design](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki#5-technical-design)
+6. [Administrative Data](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki#6-administrative-data)
+7. [Reusable Codes](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki#7-reusable-codes)
+8. [Other Notes](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki#8-other-notes)
 
 ## 2. Introduction
 Incremental Game merupakan sebuah game casual dimana player melakukan sebuah tindakan sederhana berupa melakukan tap pada screen secara berulang untuk mendapatkan gold. Gold yang sudah didapat tersebut dapat digunakan untuk mengupgrade *resource* untuk menambahkan Gold yang didapat secara otomatis melalui *Auto Collect*.
