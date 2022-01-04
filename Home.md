@@ -97,7 +97,8 @@ Mengkombinasikan kedua cara saving.Menggunakan 2 Button, yaitu *load from local*
 ### *5.1 Class Diagram*
 
 [image info](https://drive.google.com/file/d/1xCsHnPReY-ai9Q5yQxMV9-DTQDohvUop/view?usp=sharing)
-![Class Diagram](images/Incremental Game Class Diagram.png)
+
+[[/images/Incremental Game Class Diagram.png|Class Diagram]]
 
 ### *5.2 Activity Diagram*
 
