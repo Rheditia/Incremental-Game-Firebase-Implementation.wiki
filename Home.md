@@ -11,9 +11,6 @@
 3. [Technical Overview](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki#3-technical-overview)
 4. [Technical Feature](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki#4-technical-feature)
 5. [Technical Design](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki#5-technical-design)
-6. [Administrative Data](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki#6-administrative-data)
-7. [Reusable Codes](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki#7-reusable-codes)
-8. [Other Notes](https://github.com/Rheditia/Incremental-Game-Firebase-Implementation/wiki#8-other-notes)
 
 ## 2. Introduction
 Incremental Game merupakan sebuah game casual dimana player melakukan sebuah tindakan sederhana berupa melakukan tap pada screen secara berulang untuk mendapatkan gold. Gold yang sudah didapat tersebut dapat digunakan untuk mengupgrade *resource* untuk menambahkan Gold yang didapat secara otomatis melalui *Auto Collect*.
@@ -98,9 +95,4 @@ Mengkombinasikan kedua cara saving.Menggunakan 2 Button, yaitu *load from local*
 [Class Diagram](https://drive.google.com/file/d/1jDuHayZWx3gQSfeL3XjN3fJ5Omf_fHiX/view?usp=sharing)
 
 ### *5.2 Activity Diagram*
-
-## 6. Administrative Data
-
-## 7. Reusable Codes
-
-## 8. Other Notes
+[Activity Diagram](https://drive.google.com/file/d/1NDYsIDj7FvRm-Psxxn6823AmkXp45tVo/view?usp=sharing)
