@@ -96,7 +96,7 @@ Mengkombinasikan kedua cara saving.Menggunakan 2 Button, yaitu *load from local*
 ## 5. Technical Design
 ### *5.1 Class Diagram*
 
-[test diagram](image/test.png)
+[[/image/test.png]]
 
 ### *5.2 Activity Diagram*
 
